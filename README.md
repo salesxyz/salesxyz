@@ -2,10 +2,10 @@
 
 **`Fullstack Develloper`**
 <br>
-Backend Develloper, estudando novas linguagens e se aprofundando em cybersegurança
+Desenvolvedor Backend e Full Stack em formação, com foco na construção de aplicações, APIs e soluções orientadas a dados. Tenho experiência prática com Python, JavaScript, TypeScript, Node.js, React, MySQL e PostgreSQL, além de autenticação, integração de APIs, bancos relacionais, testes e documentação. Atualmente, concluo o curso Técnico em Desenvolvimento de Sistemas pelo SENAI Taguatinga e direciono meus estudos para novas tecnologias e aprofundamento em cibersegurança.
 <br>
 <br>
-Certificados em Python
+Certificados em Python, Banco de dados, cibersegurança e em Redes. (Udemy/Cisco/Bradesco)
 <br>
 
 
@@ -62,6 +62,36 @@ Certificados em Python
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" 
 />
+
+<img
+ align="left" 
+    alt="NodeJS" 
+    title="NodeJS"
+    width="50px" 
+    style="padding-right: 10px;" 
+    src= "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"
+   />
+
+   <img
+ align="left" 
+    alt="TypeScript" 
+    title="TSX"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src= "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+   />
+    <img
+ align="left" 
+    alt="JavaScript" 
+    title="JS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src= "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg"
+   />
+    
+    
+    
+    
 <br/>
 <br/>
 
