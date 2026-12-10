@@ -2,7 +2,7 @@
 
 **`Fullstack Develloper`**
 <br>
-Desenvolvedor Backend e Full Stack em formação, com foco na construção de aplicações, APIs e soluções orientadas a dados. Tenho experiência prática com Python, JavaScript, TypeScript, Node.js, React, MySQL e PostgreSQL, além de autenticação, integração de APIs, bancos relacionais, testes e documentação. Atualmente, concluo o curso Técnico em Desenvolvimento de Sistemas pelo SENAI Taguatinga e direciono meus estudos para novas tecnologias e aprofundamento em cibersegurança.
+Desenvolvedor Backend e FullStack, formado em Técnico em Desenvolvimento de Sistemas pelo SENAI Taguatinga, com experiência prática no desenvolvimento de aplicações web, APIs e soluções orientadas a dados. Possuo conhecimentos em Python, JavaScript, TypeScript, PHP, Node.js, React, Next.js e NestJS, além de experiência com MySQL, PostgreSQL, integração de APIs, autenticação, testes, documentação e arquitetura de aplicações. Também venho aprofundando meus conhecimentos em Inteligência Artificial, integração de LLMs, RAG, agentes inteligentes e serviços AWS. Tenho interesse em desenvolvimento de software, arquitetura backend, bancos de dados e cibersegurança, buscando constantemente aprimorar minhas habilidades e desenvolver soluções eficientes, escaláveis e seguras.
 <br>
 <br>
 Certificados em Python, Banco de dados, cibersegurança e em Redes. (Udemy/Cisco/Bradesco)
